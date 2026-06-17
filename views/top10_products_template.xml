@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_top_10_products" name="Top 10 Products">
+        <section class="s_top_10_products pt32 pb32" style="background-color: #fcfbf9;">
+            <div class="container">
+                <div class="mb-4">
+                    <h2 class="text-success text-uppercase fw-bold mb-1" style="color: #28a745 !important;">TOP 10 SẢN PHẨM BÁN CHẠY NHẤT</h2>
+                    <p class="text-dark">Các sản phẩm được khách hàng tin tưởng đang được bán rất tốt trên website</p>
+                </div>
+                
+                <div class="js_top_products_container d-flex flex-column gap-3">
+                    <div class="col-12 text-center text-muted py-4">
+                        <i class="fa fa-circle-o-notch fa-spin fa-2x mb-2"/>
+                        <p>Đang tải dữ liệu...</p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4 js_show_more_container d-none">
+                    <button class="btn btn-outline-success js_show_more_btn px-4 py-2 rounded-pill fw-bold">
+                        Xem thêm <i class="fa fa-angle-down ms-1"/>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>
